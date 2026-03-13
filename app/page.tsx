@@ -14,6 +14,8 @@ import Errors from '@/components/Errors';
 import Memory from '@/components/Memory';
 import Rules from '@/components/Rules';
 import Agents from '@/components/Agents';
+import OpenClaw2D from '@/components/OpenClaw2D';
+import Projetos from '@/components/Projetos';
 
 // Placeholder components for other tabs
 // (All tabs are now implemented)
@@ -32,6 +34,8 @@ export default function Home() {
       case 'memory': return <Memory />;
       case 'rules': return <Rules />;
       case 'agents': return <Agents />;
+      case 'openclaw': return <OpenClaw2D />;
+      case 'projetos': return <Projetos />;
       default: return <Overview />;
     }
   };

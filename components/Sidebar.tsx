@@ -10,7 +10,9 @@ import {
   AlertTriangle, 
   Database, 
   ShieldCheck,
-  Cpu
+  Cpu,
+  Gamepad2,
+  FolderGit2
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -24,6 +26,8 @@ const menuItems = [
   { id: 'memory', label: 'Memórias', icon: Database },
   { id: 'rules', label: 'Políticas', icon: ShieldCheck },
   { id: 'agents', label: 'Agentes', icon: Cpu },
+  { id: 'openclaw', label: 'Simulação 2D', icon: Gamepad2 },
+  { id: 'projetos', label: 'Projetos', icon: FolderGit2 },
 ];
 
 interface SidebarProps {
